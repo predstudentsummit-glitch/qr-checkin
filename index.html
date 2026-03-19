@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>全国生徒会防災サミット受付</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+
+<h1>全国生徒会防災サミット受付</h1>
+
+<h2>QRコード受付</h2>
+<div id="reader"></div>
+
+<h2>手入力受付</h2>
+<input id="manualInput" placeholder="チケットIDを入力">
+<button onclick="manualCheck()">確認</button>
+
+<div id="result">待機中</div>
+
+<h2>受付ログ</h2>
+<ul id="log"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
