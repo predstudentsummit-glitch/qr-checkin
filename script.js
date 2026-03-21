@@ -1,5 +1,5 @@
 const GAS_URL = "https://script.google.com/macros/s/AKfycbxcrCXczRDwcr2xTv72IH5JaNKC2Ftfg6Sh7BLXSG2rk48gVLrmtR7qaq8x2OHMW4ms6Q/exec"
-const TOKEN = "12345"
+const TOKEN = "secret123"
 
 const beep = new Audio("https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg")
 
